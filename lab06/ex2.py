@@ -17,14 +17,17 @@ axs1[0].set_title("x")
 axs1[0].plot(range(len(x)), x)
 
 x = np.convolve(x,x)
+x = x / np.mean(x)
 axs1[1].set_title("Prima convolutie")
 axs1[1].plot(range(len(x)), x)
 
 x = np.convolve(x,x)
+x = x / np.mean(x)
 axs2[0].set_title("A doua convolutie")
 axs2[0].plot(range(len(x)), x)
 
 x = np.convolve(x,x)
+x = x / np.mean(x)
 axs2[1].set_title("A treia convolutie")
 axs2[1].plot(range(len(x)), x)
 
